@@ -1,0 +1,91 @@
+{
+  "PS-01": {
+    "labels": [
+      "delivery",
+      "billing"
+    ],
+    "weights": {
+      "amount": 0.0,
+      "arrival": 0.0,
+      "billing": 0.0,
+      "charge": 0.0,
+      "copy": 0.0,
+      "courier": 0.0,
+      "date": 0.0,
+      "delay": 0.0,
+      "delivery": 0.0,
+      "dispatch": 0.0,
+      "dispute": 0.0,
+      "invoice": 0.0,
+      "package": 0.0,
+      "parcel": 0.0,
+      "payment": 0.0,
+      "receipt": 0.0,
+      "request": 0.0,
+      "shipment": 0.0,
+      "status": 0.0,
+      "tax": 0.0,
+      "tracking": 0.0,
+      "update": 0.0
+    },
+    "bias": 0.0
+  },
+  "PS-02": {
+    "labels": [
+      "access",
+      "technical"
+    ],
+    "weights": {
+      "access": 0.0,
+      "account": 0.0,
+      "application": 0.0,
+      "bug": 0.0,
+      "crash": 0.0,
+      "error": 0.0,
+      "failure": 0.0,
+      "freezing": 0.0,
+      "in": 0.0,
+      "issue": 0.0,
+      "locked": 0.0,
+      "login": 0.0,
+      "network": 0.0,
+      "page": 0.0,
+      "password": 0.0,
+      "reset": 0.0,
+      "screen": 0.0,
+      "server": 0.0,
+      "sign": 0.0,
+      "system": 0.0,
+      "timeout": 0.0
+    },
+    "bias": 0.0
+  },
+  "PS-03": {
+    "labels": [
+      "refund",
+      "product"
+    ],
+    "weights": {
+      "availability": 0.0,
+      "cancel": 0.0,
+      "colour": 0.0,
+      "delay": 0.0,
+      "details": 0.0,
+      "features": 0.0,
+      "information": 0.0,
+      "item": 0.0,
+      "money": 0.0,
+      "options": 0.0,
+      "payment": 0.0,
+      "product": 0.0,
+      "refund": 0.0,
+      "request": 0.0,
+      "return": 0.0,
+      "size": 0.0,
+      "specification": 0.0,
+      "status": 0.0,
+      "stock": 0.0
+    },
+    "bias": 0.0
+  }
+}

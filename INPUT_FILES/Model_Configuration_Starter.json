@@ -1,0 +1,17 @@
+{
+  "PS-01": {
+    "epochs": 2,
+    "learning_rate": 0.01,
+    "seed": 42
+  },
+  "PS-02": {
+    "epochs": 2,
+    "learning_rate": 0.01,
+    "seed": 42
+  },
+  "PS-03": {
+    "epochs": 2,
+    "learning_rate": 0.01,
+    "seed": 42
+  }
+}

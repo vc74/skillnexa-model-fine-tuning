@@ -1,0 +1,7 @@
+Submit by 06 December 2026.
+- Fine_Tuning_Checklist.csv (all 24 checks completed)
+- Model_Configuration.json and runs/ (three execution JSON logs, three prediction CSVs and three checkpoint JSONs)
+- Final_Operational_Summary.pdf (per-model results, parameter changes, accuracy, exceptions and status)
+- Repository_Link.txt (reviewer-accessible GitHub repository containing source, configuration and run artifacts)
+- COMPLETION_NOTE.txt (actual completion date, outstanding items and repository link)
+Share one Google Drive folder with the authorized reviewer as Viewer. Do not include credentials. No live system access is required.

@@ -1,0 +1,4 @@
+model_id,task,label_0,label_1,train_rows,validation_rows
+PS-01,Binary intent classification,delivery,billing,60,20
+PS-02,Binary intent classification,access,technical,60,20
+PS-03,Binary intent classification,refund,product,60,20

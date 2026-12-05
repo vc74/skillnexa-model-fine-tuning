@@ -1,0 +1,25 @@
+model_id,check_id,check,result,evidence,checked_utc
+PS-01,C01,Verify source schema and IDs,PASS,"240 records; required columns verified; 240 unique IDs; no empty IDs, text or labels",2026-12-05T09:26:32.492053+00:00
+PS-01,C02,Verify split counts and separation,PASS,60 train and 20 validation records per model; validation excluded from training,2026-12-05T09:26:32.492053+00:00
+PS-01,C03,Verify approved config,PASS,"Approved configuration verified: epochs=12, learning_rate=0.15, seed=42",2026-12-05T09:26:32.492053+00:00
+PS-01,C04,Execute local training,PASS,Local train.py execution completed successfully for this model,2026-12-05T09:26:32.492053+00:00
+PS-01,C05,Verify source checksum and timestamps,PASS,Execution log UTC timestamps and source SHA-256 independently verified,2026-12-05T09:26:32.492053+00:00
+PS-01,C06,Compare all 20 predictions against matrix,PASS,All 20 prediction rows matched the corresponding validation records,2026-12-05T09:26:32.492053+00:00
+PS-01,C07,Recalculate accuracy and assess target,PASS,Independent accuracy recalculation: 20/20 (100%); target >=90% achieved,2026-12-05T09:26:32.492053+00:00
+PS-01,C08,Preserve run artifacts and document exceptions,PASS,Three run artifacts preserved; initial UTF-8 BOM parsing issue corrected before successful run; no unresolved exceptions,2026-12-05T09:26:32.492053+00:00
+PS-02,C01,Verify source schema and IDs,PASS,"240 records; required columns verified; 240 unique IDs; no empty IDs, text or labels",2026-12-05T09:26:32.492053+00:00
+PS-02,C02,Verify split counts and separation,PASS,60 train and 20 validation records per model; validation excluded from training,2026-12-05T09:26:32.492053+00:00
+PS-02,C03,Verify approved config,PASS,"Approved configuration verified: epochs=12, learning_rate=0.15, seed=42",2026-12-05T09:26:32.492053+00:00
+PS-02,C04,Execute local training,PASS,Local train.py execution completed successfully for this model,2026-12-05T09:26:32.492053+00:00
+PS-02,C05,Verify source checksum and timestamps,PASS,Execution log UTC timestamps and source SHA-256 independently verified,2026-12-05T09:26:32.492053+00:00
+PS-02,C06,Compare all 20 predictions against matrix,PASS,All 20 prediction rows matched the corresponding validation records,2026-12-05T09:26:32.492053+00:00
+PS-02,C07,Recalculate accuracy and assess target,PASS,Independent accuracy recalculation: 20/20 (100%); target >=90% achieved,2026-12-05T09:26:32.492053+00:00
+PS-02,C08,Preserve run artifacts and document exceptions,PASS,Three run artifacts preserved; initial UTF-8 BOM parsing issue corrected before successful run; no unresolved exceptions,2026-12-05T09:26:32.492053+00:00
+PS-03,C01,Verify source schema and IDs,PASS,"240 records; required columns verified; 240 unique IDs; no empty IDs, text or labels",2026-12-05T09:26:32.492053+00:00
+PS-03,C02,Verify split counts and separation,PASS,60 train and 20 validation records per model; validation excluded from training,2026-12-05T09:26:32.492053+00:00
+PS-03,C03,Verify approved config,PASS,"Approved configuration verified: epochs=12, learning_rate=0.15, seed=42",2026-12-05T09:26:32.492053+00:00
+PS-03,C04,Execute local training,PASS,Local train.py execution completed successfully for this model,2026-12-05T09:26:32.492053+00:00
+PS-03,C05,Verify source checksum and timestamps,PASS,Execution log UTC timestamps and source SHA-256 independently verified,2026-12-05T09:26:32.492053+00:00
+PS-03,C06,Compare all 20 predictions against matrix,PASS,All 20 prediction rows matched the corresponding validation records,2026-12-05T09:26:32.492053+00:00
+PS-03,C07,Recalculate accuracy and assess target,PASS,Independent accuracy recalculation: 20/20 (100%); target >=90% achieved,2026-12-05T09:26:32.492053+00:00
+PS-03,C08,Preserve run artifacts and document exceptions,PASS,Three run artifacts preserved; initial UTF-8 BOM parsing issue corrected before successful run; no unresolved exceptions,2026-12-05T09:26:32.492053+00:00

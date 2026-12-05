@@ -1,0 +1,8 @@
+Priya Sen | Model Fine-tuning
+Job ID: xFQqVgXUF0CKclknBOTJ | Compensation: INR 911 | Deadline: 06 December 2026 | Duration: 1 business day
+Objective: complete the local fine-tuning checklist for three assigned intent classification models.
+1. Read INPUT_FILES/Technical_Specification_Sheet.txt and Fine_Tuning_Handbook.txt; inspect Assigned_Model_Register.csv and Clean_Data_Matrix.csv.
+2. Verify the source data and configure the three models using the supplied starter JSON and approved settings. Preserve the base checkpoints.
+3. Run the provided train.py locally as described in the handbook. Retain genuine timestamped outputs.
+4. Cross-check all 60 validation predictions, calculate accuracy per model and complete Fine_Tuning_Checklist.csv.
+5. Write the final operational summary PDF, including any exceptions and actual results. Publish the source and execution logs in a reviewer-accessible GitHub repository; submit one Google Drive folder with authorized reviewer Viewer access.

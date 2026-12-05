@@ -1,0 +1,7 @@
+Sequence for each assigned model:
+1. Check assigned ID, label set, unique record IDs, nonempty texts, split counts and training/validation separation in Clean_Data_Matrix.csv.
+2. Copy Model_Configuration_Starter.json to Model_Configuration.json and align values with Technical_Specification_Sheet.txt. Preserve base_models.json.
+3. From INPUT_FILES run python train.py --config Model_Configuration.json --out runs. This updates the supplied checkpoint parameters locally; no external account or GPU required.
+4. Inspect each execution JSON and compare every prediction row with the matching validation source record. Independently calculate correct predictions / 20. Record mismatches and actual results.
+5. Complete the checklist per model, preserve original source, config, predictions, weights and timestamped execution JSON. If a run fails, preserve evidence and document the reason before rerunning. Do not invent logs.
+6. Summarize actual parameter changes, baseline and final accuracy, validation discrepancies and remaining actions. Respond to applicable operational queries within 24 hours.

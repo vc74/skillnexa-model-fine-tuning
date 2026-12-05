@@ -1,0 +1,241 @@
+record_id,model_id,split,text,label
+PS-01-T001,PS-01,train,Please help with parcel tracking,delivery
+PS-01-T002,PS-01,train,Please help with invoice copy,billing
+PS-01-T003,PS-01,train,Please help with shipment delay,delivery
+PS-01-T004,PS-01,train,Please help with billing amount,billing
+PS-01-T005,PS-01,train,Please help with delivery date,delivery
+PS-01-T006,PS-01,train,Please help with receipt request,billing
+PS-01-T007,PS-01,train,Please help with courier update,delivery
+PS-01-T008,PS-01,train,Please help with charge dispute,billing
+PS-01-T009,PS-01,train,Please help with package arrival,delivery
+PS-01-T010,PS-01,train,Please help with payment receipt,billing
+PS-01-T011,PS-01,train,Please help with dispatch status,delivery
+PS-01-T012,PS-01,train,Please help with tax invoice,billing
+PS-01-T013,PS-01,train,Need assistance regarding parcel tracking,delivery
+PS-01-T014,PS-01,train,Need assistance regarding invoice copy,billing
+PS-01-T015,PS-01,train,Need assistance regarding shipment delay,delivery
+PS-01-T016,PS-01,train,Need assistance regarding billing amount,billing
+PS-01-T017,PS-01,train,Need assistance regarding delivery date,delivery
+PS-01-T018,PS-01,train,Need assistance regarding receipt request,billing
+PS-01-T019,PS-01,train,Need assistance regarding courier update,delivery
+PS-01-T020,PS-01,train,Need assistance regarding charge dispute,billing
+PS-01-T021,PS-01,train,Need assistance regarding package arrival,delivery
+PS-01-T022,PS-01,train,Need assistance regarding payment receipt,billing
+PS-01-T023,PS-01,train,Need assistance regarding dispatch status,delivery
+PS-01-T024,PS-01,train,Need assistance regarding tax invoice,billing
+PS-01-T025,PS-01,train,Question about parcel tracking,delivery
+PS-01-T026,PS-01,train,Question about invoice copy,billing
+PS-01-T027,PS-01,train,Question about shipment delay,delivery
+PS-01-T028,PS-01,train,Question about billing amount,billing
+PS-01-T029,PS-01,train,Question about delivery date,delivery
+PS-01-T030,PS-01,train,Question about receipt request,billing
+PS-01-T031,PS-01,train,Question about courier update,delivery
+PS-01-T032,PS-01,train,Question about charge dispute,billing
+PS-01-T033,PS-01,train,Question about package arrival,delivery
+PS-01-T034,PS-01,train,Question about payment receipt,billing
+PS-01-T035,PS-01,train,Question about dispatch status,delivery
+PS-01-T036,PS-01,train,Question about tax invoice,billing
+PS-01-T037,PS-01,train,Can you check parcel tracking,delivery
+PS-01-T038,PS-01,train,Can you check invoice copy,billing
+PS-01-T039,PS-01,train,Can you check shipment delay,delivery
+PS-01-T040,PS-01,train,Can you check billing amount,billing
+PS-01-T041,PS-01,train,Can you check delivery date,delivery
+PS-01-T042,PS-01,train,Can you check receipt request,billing
+PS-01-T043,PS-01,train,Can you check courier update,delivery
+PS-01-T044,PS-01,train,Can you check charge dispute,billing
+PS-01-T045,PS-01,train,Can you check package arrival,delivery
+PS-01-T046,PS-01,train,Can you check payment receipt,billing
+PS-01-T047,PS-01,train,Can you check dispatch status,delivery
+PS-01-T048,PS-01,train,Can you check tax invoice,billing
+PS-01-T049,PS-01,train,Please help with parcel tracking,delivery
+PS-01-T050,PS-01,train,Please help with invoice copy,billing
+PS-01-T051,PS-01,train,Please help with shipment delay,delivery
+PS-01-T052,PS-01,train,Please help with billing amount,billing
+PS-01-T053,PS-01,train,Please help with delivery date,delivery
+PS-01-T054,PS-01,train,Please help with receipt request,billing
+PS-01-T055,PS-01,train,Please help with courier update,delivery
+PS-01-T056,PS-01,train,Please help with charge dispute,billing
+PS-01-T057,PS-01,train,Please help with package arrival,delivery
+PS-01-T058,PS-01,train,Please help with payment receipt,billing
+PS-01-T059,PS-01,train,Please help with dispatch status,delivery
+PS-01-T060,PS-01,train,Please help with tax invoice,billing
+PS-01-V001,PS-01,validation,I would like information about parcel tracking,delivery
+PS-01-V002,PS-01,validation,I would like information about invoice copy,billing
+PS-01-V003,PS-01,validation,I would like information about shipment delay,delivery
+PS-01-V004,PS-01,validation,I would like information about billing amount,billing
+PS-01-V005,PS-01,validation,I would like information about delivery date,delivery
+PS-01-V006,PS-01,validation,I would like information about receipt request,billing
+PS-01-V007,PS-01,validation,I would like information about courier update,delivery
+PS-01-V008,PS-01,validation,I would like information about charge dispute,billing
+PS-01-V009,PS-01,validation,I would like information about package arrival,delivery
+PS-01-V010,PS-01,validation,I would like information about payment receipt,billing
+PS-01-V011,PS-01,validation,I would like information about dispatch status,delivery
+PS-01-V012,PS-01,validation,I would like information about tax invoice,billing
+PS-01-V013,PS-01,validation,Could you assist with parcel tracking,delivery
+PS-01-V014,PS-01,validation,Could you assist with invoice copy,billing
+PS-01-V015,PS-01,validation,Could you assist with shipment delay,delivery
+PS-01-V016,PS-01,validation,Could you assist with billing amount,billing
+PS-01-V017,PS-01,validation,Could you assist with delivery date,delivery
+PS-01-V018,PS-01,validation,Could you assist with receipt request,billing
+PS-01-V019,PS-01,validation,Could you assist with courier update,delivery
+PS-01-V020,PS-01,validation,Could you assist with charge dispute,billing
+PS-02-T001,PS-02,train,Please help with password reset,access
+PS-02-T002,PS-02,train,Please help with page crash,technical
+PS-02-T003,PS-02,train,Please help with login issue,access
+PS-02-T004,PS-02,train,Please help with server error,technical
+PS-02-T005,PS-02,train,Please help with account access,access
+PS-02-T006,PS-02,train,Please help with screen freezing,technical
+PS-02-T007,PS-02,train,Please help with sign in failure,access
+PS-02-T008,PS-02,train,Please help with application bug,technical
+PS-02-T009,PS-02,train,Please help with locked account,access
+PS-02-T010,PS-02,train,Please help with network failure,technical
+PS-02-T011,PS-02,train,Please help with reset password,access
+PS-02-T012,PS-02,train,Please help with system timeout,technical
+PS-02-T013,PS-02,train,Need assistance regarding password reset,access
+PS-02-T014,PS-02,train,Need assistance regarding page crash,technical
+PS-02-T015,PS-02,train,Need assistance regarding login issue,access
+PS-02-T016,PS-02,train,Need assistance regarding server error,technical
+PS-02-T017,PS-02,train,Need assistance regarding account access,access
+PS-02-T018,PS-02,train,Need assistance regarding screen freezing,technical
+PS-02-T019,PS-02,train,Need assistance regarding sign in failure,access
+PS-02-T020,PS-02,train,Need assistance regarding application bug,technical
+PS-02-T021,PS-02,train,Need assistance regarding locked account,access
+PS-02-T022,PS-02,train,Need assistance regarding network failure,technical
+PS-02-T023,PS-02,train,Need assistance regarding reset password,access
+PS-02-T024,PS-02,train,Need assistance regarding system timeout,technical
+PS-02-T025,PS-02,train,Question about password reset,access
+PS-02-T026,PS-02,train,Question about page crash,technical
+PS-02-T027,PS-02,train,Question about login issue,access
+PS-02-T028,PS-02,train,Question about server error,technical
+PS-02-T029,PS-02,train,Question about account access,access
+PS-02-T030,PS-02,train,Question about screen freezing,technical
+PS-02-T031,PS-02,train,Question about sign in failure,access
+PS-02-T032,PS-02,train,Question about application bug,technical
+PS-02-T033,PS-02,train,Question about locked account,access
+PS-02-T034,PS-02,train,Question about network failure,technical
+PS-02-T035,PS-02,train,Question about reset password,access
+PS-02-T036,PS-02,train,Question about system timeout,technical
+PS-02-T037,PS-02,train,Can you check password reset,access
+PS-02-T038,PS-02,train,Can you check page crash,technical
+PS-02-T039,PS-02,train,Can you check login issue,access
+PS-02-T040,PS-02,train,Can you check server error,technical
+PS-02-T041,PS-02,train,Can you check account access,access
+PS-02-T042,PS-02,train,Can you check screen freezing,technical
+PS-02-T043,PS-02,train,Can you check sign in failure,access
+PS-02-T044,PS-02,train,Can you check application bug,technical
+PS-02-T045,PS-02,train,Can you check locked account,access
+PS-02-T046,PS-02,train,Can you check network failure,technical
+PS-02-T047,PS-02,train,Can you check reset password,access
+PS-02-T048,PS-02,train,Can you check system timeout,technical
+PS-02-T049,PS-02,train,Please help with password reset,access
+PS-02-T050,PS-02,train,Please help with page crash,technical
+PS-02-T051,PS-02,train,Please help with login issue,access
+PS-02-T052,PS-02,train,Please help with server error,technical
+PS-02-T053,PS-02,train,Please help with account access,access
+PS-02-T054,PS-02,train,Please help with screen freezing,technical
+PS-02-T055,PS-02,train,Please help with sign in failure,access
+PS-02-T056,PS-02,train,Please help with application bug,technical
+PS-02-T057,PS-02,train,Please help with locked account,access
+PS-02-T058,PS-02,train,Please help with network failure,technical
+PS-02-T059,PS-02,train,Please help with reset password,access
+PS-02-T060,PS-02,train,Please help with system timeout,technical
+PS-02-V001,PS-02,validation,I would like information about password reset,access
+PS-02-V002,PS-02,validation,I would like information about page crash,technical
+PS-02-V003,PS-02,validation,I would like information about login issue,access
+PS-02-V004,PS-02,validation,I would like information about server error,technical
+PS-02-V005,PS-02,validation,I would like information about account access,access
+PS-02-V006,PS-02,validation,I would like information about screen freezing,technical
+PS-02-V007,PS-02,validation,I would like information about sign in failure,access
+PS-02-V008,PS-02,validation,I would like information about application bug,technical
+PS-02-V009,PS-02,validation,I would like information about locked account,access
+PS-02-V010,PS-02,validation,I would like information about network failure,technical
+PS-02-V011,PS-02,validation,I would like information about reset password,access
+PS-02-V012,PS-02,validation,I would like information about system timeout,technical
+PS-02-V013,PS-02,validation,Could you assist with password reset,access
+PS-02-V014,PS-02,validation,Could you assist with page crash,technical
+PS-02-V015,PS-02,validation,Could you assist with login issue,access
+PS-02-V016,PS-02,validation,Could you assist with server error,technical
+PS-02-V017,PS-02,validation,Could you assist with account access,access
+PS-02-V018,PS-02,validation,Could you assist with screen freezing,technical
+PS-02-V019,PS-02,validation,Could you assist with sign in failure,access
+PS-02-V020,PS-02,validation,Could you assist with application bug,technical
+PS-03-T001,PS-03,train,Please help with refund request,refund
+PS-03-T002,PS-03,train,Please help with product details,product
+PS-03-T003,PS-03,train,Please help with money return,refund
+PS-03-T004,PS-03,train,Please help with item features,product
+PS-03-T005,PS-03,train,Please help with refund status,refund
+PS-03-T006,PS-03,train,Please help with size information,product
+PS-03-T007,PS-03,train,Please help with return payment,refund
+PS-03-T008,PS-03,train,Please help with stock availability,product
+PS-03-T009,PS-03,train,Please help with refund delay,refund
+PS-03-T010,PS-03,train,Please help with product specification,product
+PS-03-T011,PS-03,train,Please help with cancel refund,refund
+PS-03-T012,PS-03,train,Please help with colour options,product
+PS-03-T013,PS-03,train,Need assistance regarding refund request,refund
+PS-03-T014,PS-03,train,Need assistance regarding product details,product
+PS-03-T015,PS-03,train,Need assistance regarding money return,refund
+PS-03-T016,PS-03,train,Need assistance regarding item features,product
+PS-03-T017,PS-03,train,Need assistance regarding refund status,refund
+PS-03-T018,PS-03,train,Need assistance regarding size information,product
+PS-03-T019,PS-03,train,Need assistance regarding return payment,refund
+PS-03-T020,PS-03,train,Need assistance regarding stock availability,product
+PS-03-T021,PS-03,train,Need assistance regarding refund delay,refund
+PS-03-T022,PS-03,train,Need assistance regarding product specification,product
+PS-03-T023,PS-03,train,Need assistance regarding cancel refund,refund
+PS-03-T024,PS-03,train,Need assistance regarding colour options,product
+PS-03-T025,PS-03,train,Question about refund request,refund
+PS-03-T026,PS-03,train,Question about product details,product
+PS-03-T027,PS-03,train,Question about money return,refund
+PS-03-T028,PS-03,train,Question about item features,product
+PS-03-T029,PS-03,train,Question about refund status,refund
+PS-03-T030,PS-03,train,Question about size information,product
+PS-03-T031,PS-03,train,Question about return payment,refund
+PS-03-T032,PS-03,train,Question about stock availability,product
+PS-03-T033,PS-03,train,Question about refund delay,refund
+PS-03-T034,PS-03,train,Question about product specification,product
+PS-03-T035,PS-03,train,Question about cancel refund,refund
+PS-03-T036,PS-03,train,Question about colour options,product
+PS-03-T037,PS-03,train,Can you check refund request,refund
+PS-03-T038,PS-03,train,Can you check product details,product
+PS-03-T039,PS-03,train,Can you check money return,refund
+PS-03-T040,PS-03,train,Can you check item features,product
+PS-03-T041,PS-03,train,Can you check refund status,refund
+PS-03-T042,PS-03,train,Can you check size information,product
+PS-03-T043,PS-03,train,Can you check return payment,refund
+PS-03-T044,PS-03,train,Can you check stock availability,product
+PS-03-T045,PS-03,train,Can you check refund delay,refund
+PS-03-T046,PS-03,train,Can you check product specification,product
+PS-03-T047,PS-03,train,Can you check cancel refund,refund
+PS-03-T048,PS-03,train,Can you check colour options,product
+PS-03-T049,PS-03,train,Please help with refund request,refund
+PS-03-T050,PS-03,train,Please help with product details,product
+PS-03-T051,PS-03,train,Please help with money return,refund
+PS-03-T052,PS-03,train,Please help with item features,product
+PS-03-T053,PS-03,train,Please help with refund status,refund
+PS-03-T054,PS-03,train,Please help with size information,product
+PS-03-T055,PS-03,train,Please help with return payment,refund
+PS-03-T056,PS-03,train,Please help with stock availability,product
+PS-03-T057,PS-03,train,Please help with refund delay,refund
+PS-03-T058,PS-03,train,Please help with product specification,product
+PS-03-T059,PS-03,train,Please help with cancel refund,refund
+PS-03-T060,PS-03,train,Please help with colour options,product
+PS-03-V001,PS-03,validation,I would like information about refund request,refund
+PS-03-V002,PS-03,validation,I would like information about product details,product
+PS-03-V003,PS-03,validation,I would like information about money return,refund
+PS-03-V004,PS-03,validation,I would like information about item features,product
+PS-03-V005,PS-03,validation,I would like information about refund status,refund
+PS-03-V006,PS-03,validation,I would like information about size information,product
+PS-03-V007,PS-03,validation,I would like information about return payment,refund
+PS-03-V008,PS-03,validation,I would like information about stock availability,product
+PS-03-V009,PS-03,validation,I would like information about refund delay,refund
+PS-03-V010,PS-03,validation,I would like information about product specification,product
+PS-03-V011,PS-03,validation,I would like information about cancel refund,refund
+PS-03-V012,PS-03,validation,I would like information about colour options,product
+PS-03-V013,PS-03,validation,Could you assist with refund request,refund
+PS-03-V014,PS-03,validation,Could you assist with product details,product
+PS-03-V015,PS-03,validation,Could you assist with money return,refund
+PS-03-V016,PS-03,validation,Could you assist with item features,product
+PS-03-V017,PS-03,validation,Could you assist with refund status,refund
+PS-03-V018,PS-03,validation,Could you assist with size information,product
+PS-03-V019,PS-03,validation,Could you assist with return payment,refund
+PS-03-V020,PS-03,validation,Could you assist with stock availability,product
